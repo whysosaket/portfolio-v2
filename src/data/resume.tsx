@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "Software Engineer. I love building. Very active on GitHub.",
   summary:
-    "Previously, I was a Founding Engineer at [Mem0](https://mem0.ai) (YC S24), where I co-authored the [Mem0 paper](https://doi.org/10.3233/FAIA251160) published at ECAI 2025, co-maintain the [mem0ai npm package](https://www.npmjs.com/package/mem0ai) (~1M monthly downloads), and am the #5 committer on [mem0ai/mem0](https://github.com/mem0ai/mem0) (~70K stars, 173 commits). I'm ambitious and always looking to push my limits.",
+    "Previously, I was a Founding Engineer at [Mem0](https://mem0.ai) (YC S24), where I co-authored the [Mem0 paper](https://doi.org/10.3233/FAIA251160) published at ECAI 2025, co-maintained the [mem0ai npm package](https://www.npmjs.com/package/mem0ai) (~1M monthly downloads), and ranked #5 among committers on [mem0ai/mem0](https://github.com/mem0ai/mem0) (~70K stars, 173 commits). I'm ambitious and always looking to push my limits.",
   avatarUrl: "/me.jpeg",
   skills: [
     "React",
@@ -83,7 +83,7 @@ export const DATA = {
       company: "Founder at Stealth",
       href: undefined,
       badges: [],
-      logoUrl: undefined,
+      logoUrl: "/stealth-avatar.jpeg",
       start: "Oct 2026",
       end: "Present",
     },
@@ -103,8 +103,8 @@ export const DATA = {
           start: "Jan 2025",
           end: "Sep 2026",
           bullets: [
-            "Co-maintains TypeScript SDK (~1M monthly downloads)",
-            "#5 committer on mem0ai/mem0 (~70K stars, 173 commits)",
+            "Co-maintained the TypeScript SDK (~1M monthly downloads)",
+            "Ranked #5 among committers on mem0ai/mem0 (~70K stars, 173 commits)",
             "Co-authored Mem0 paper published at ECAI 2025",
             "Built the open-source TypeScript SDK (mem0-ts)",
             "Co-developed OpenMemory Cloud and MCP Server/UI",
@@ -141,8 +141,8 @@ export const DATA = {
       end: "Present",
       isDefaultOpen: true,
       bullets: [
-        "Deploy and containerize Spring Boot applications on AWS EKS",
-        "Operate in a hybrid/remote setup with production workloads",
+        "Deployed and containerized Spring Boot applications on AWS EKS",
+        "Operated in a hybrid/remote setup with production workloads",
       ],
     },
     {
