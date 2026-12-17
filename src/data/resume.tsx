@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "Software Engineer. I love building. Very active on GitHub.",
   summary:
-    "I'm the founder of [Orka](https://tryorka.ai) at Quaylabs, building open-source shared context for coding agents. Previously, I was a Founding Engineer at [Mem0](https://mem0.ai) (YC S24), where I co-authored the [Mem0 paper](https://doi.org/10.3233/FAIA251160) published at ECAI 2025, co-maintain the [mem0ai npm package](https://www.npmjs.com/package/mem0ai) (~1M monthly downloads), and am the #5 committer on [mem0ai/mem0](https://github.com/mem0ai/mem0) (~70K stars, 173 commits). I'm ambitious and always looking to push my limits.",
+    "Previously, I was a Founding Engineer at [Mem0](https://mem0.ai) (YC S24), where I co-authored the [Mem0 paper](https://doi.org/10.3233/FAIA251160) published at ECAI 2025, co-maintain the [mem0ai npm package](https://www.npmjs.com/package/mem0ai) (~1M monthly downloads), and am the #5 committer on [mem0ai/mem0](https://github.com/mem0ai/mem0) (~70K stars, 173 commits). I'm ambitious and always looking to push my limits.",
   avatarUrl: "/me.jpeg",
   skills: [
     "React",
@@ -80,21 +80,12 @@ export const DATA = {
 
   work: [
     {
-      company: "Orka (Quaylabs)",
-      href: "https://tryorka.ai",
+      company: "Founder at Stealth",
+      href: undefined,
       badges: [],
-      location: "Remote",
-      logoUrl: "/orka_logo.png",
-      title: "Founder",
+      logoUrl: undefined,
       start: "Oct 2026",
       end: "Present",
-      isDefaultOpen: true,
-      bullets: [
-        "Building open-source shared context for coding agents",
-        "Top contributor with 138 commits across 31 releases in 5 weeks",
-        "Developed macOS app for sharing memories, skills, plans and coding sessions across team agents",
-        "Open source at github.com/quaylabshq/orka",
-      ],
     },
     {
       company: "Mem0 (YC S24)",
@@ -205,64 +196,6 @@ export const DATA = {
     },
   ],
   projects: [
-    {
-      title: "Orka",
-      href: "https://tryorka.ai",
-      dates: "2026",
-      active: true,
-      description:
-        "Open-source macOS app that shares memories, skills, plans and coding sessions across a team's Codex and Claude Code. Top contributor with 138 commits across 31 releases.",
-      technologies: [
-        "TypeScript",
-        "Electron",
-        "React",
-        "AI Agents",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://tryorka.ai",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/quaylabshq/orka",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "",
-      category: "Full Stack",
-    },
-    {
-      title: "BrowserOps",
-      href: "https://github.com/quaylabshq/browserops",
-      dates: "2026",
-      active: true,
-      description:
-        "MCP server that drives a live Chrome browser for AI agents. Enables automated browser interactions through the Model Context Protocol.",
-      technologies: [
-        "TypeScript",
-        "MCP",
-        "Chrome",
-        "Puppeteer",
-      ],
-      links: [
-        {
-          type: "Source",
-          href: "https://github.com/quaylabshq/browserops",
-          icon: <Icons.github className="size-3" />,
-        },
-        {
-          type: "npm",
-          href: "https://www.npmjs.com/package/browserops",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "",
-      video: "",
-      category: "Backend",
-    },
     {
       title: "SixthSense",
       href: "https://sixthsense.vercel.app/",
