@@ -146,6 +146,42 @@ export default function Page() {
           </div>
         </div>
       </section>
+      {DATA.publications && DATA.publications.length > 0 && (
+        <section id="publications">
+          <div className="flex min-h-0 flex-col gap-y-3">
+            <BlurFade delay={BLUR_FADE_DELAY * 10.5}>
+              <h2 className="text-xl font-bold">Publications</h2>
+            </BlurFade>
+            {DATA.publications.map((pub, id) => (
+              <BlurFade key={pub.title} delay={BLUR_FADE_DELAY * 10.6 + id * 0.05}>
+                <div className="rounded-lg border bg-card p-4 text-card-foreground">
+                  <h3 className="font-semibold text-sm leading-tight">{pub.title}</h3>
+                  <p className="text-xs text-muted-foreground mt-1">{pub.authors}</p>
+                  <p className="text-xs text-muted-foreground mt-1">{pub.venue}</p>
+                  <div className="flex gap-2 mt-2">
+                    <Link
+                      href={pub.doi}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs text-blue-500 hover:underline"
+                    >
+                      DOI
+                    </Link>
+                    <Link
+                      href={pub.arxiv}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-xs text-blue-500 hover:underline"
+                    >
+                      arXiv
+                    </Link>
+                  </div>
+                </div>
+              </BlurFade>
+            ))}
+          </div>
+        </section>
+      )}
       <section id="projects">
         <div className="space-y-12 w-full py-6">
           <BlurFade delay={BLUR_FADE_DELAY * 11}>

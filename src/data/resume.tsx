@@ -10,7 +10,7 @@ export const DATA = {
   description:
     "Software Engineer. I love building. Very active on GitHub.",
   summary:
-    "I'm a Founding Engineer at Mem0. I've worked across the stack, leading efforts in frontend, backend, infrastructure, TypeScript SDKs, while also contributing to open source integrations. I currently lead forward deployment and focus on Backend. I'm ambitious and always looking to push my limits.",
+    "Previously, I was a Founding Engineer at [Mem0](https://mem0.ai) (YC S24), where I co-authored the [Mem0 paper](https://doi.org/10.3233/FAIA251160) published at ECAI 2025, co-maintained the [mem0ai npm package](https://www.npmjs.com/package/mem0ai) (~1M monthly downloads), and ranked #5 among committers on [mem0ai/mem0](https://github.com/mem0ai/mem0) (~70K stars, 173 commits). I'm ambitious and always looking to push my limits.",
   avatarUrl: "/me.jpeg",
   skills: [
     "React",
@@ -29,6 +29,16 @@ export const DATA = {
     "C",
     "TailwindCSS",
     "Framer Motion",
+  ],
+  publications: [
+    {
+      title: "Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory",
+      venue: "ECAI 2025 (27th European Conference on Artificial Intelligence)",
+      authors: "Prateek Chhikara, Dev Khant, Saket Aryan, Taranjeet Singh, Deshraj Yadav",
+      doi: "https://doi.org/10.3233/FAIA251160",
+      arxiv: "https://arxiv.org/abs/2504.19413",
+      year: 2025,
+    },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -70,26 +80,33 @@ export const DATA = {
 
   work: [
     {
+      company: "Founder at Stealth",
+      href: undefined,
+      badges: [],
+      logoUrl: "/stealth-avatar.jpeg",
+      start: "Oct 2026",
+      end: "Present",
+    },
+    {
       company: "Mem0 (YC S24)",
       href: "https://mem0.ai/",
       badges: ["Remote"],
       location: "San Francisco Bay Area · Remote",
       logoUrl: "/mem0_logo.jpeg",
-      // Multiple positions (promotions)
       start: "Jan 2025",
-      end: "Present",
+      end: "Sep 2026",
       isDefaultOpen: true,
       positions: [
         {
-          title: "Member of Technical Staff",
+          title: "Founding Engineer",
           employmentType: "Full-time",
           start: "Jan 2025",
-          end: "Present",
+          end: "Sep 2026",
           bullets: [
-            "Maintains TypeScript SDK (80k+ monthly downloads)",
-            "Developed TS Community SDK on top of LangChain (21k+ monthly downloads)",
-            "Developed Mem0 MCP on Smithery (18k+ monthly downloads)",
-            "Developed OSS SDK in TypeScript",
+            "Co-maintained the TypeScript SDK (~1M monthly downloads)",
+            "Ranked #5 among committers on mem0ai/mem0 (~70K stars, 173 commits)",
+            "Co-authored Mem0 paper published at ECAI 2025",
+            "Built the open-source TypeScript SDK (mem0-ts)",
             "Co-developed OpenMemory Cloud and MCP Server/UI",
             "Co-developed OpenMemory Chrome Extension",
             "Built integrations for LangChain, ElizaOS, MCP, Flowise, Mastra, and more",
@@ -124,8 +141,8 @@ export const DATA = {
       end: "Present",
       isDefaultOpen: true,
       bullets: [
-        "Deploy and containerize Spring Boot applications on AWS EKS",
-        "Operate in a hybrid/remote setup with production workloads",
+        "Deployed and containerized Spring Boot applications on AWS EKS",
+        "Operated in a hybrid/remote setup with production workloads",
       ],
     },
     {
